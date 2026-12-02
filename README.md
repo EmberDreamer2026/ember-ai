@@ -272,7 +272,7 @@ Ember AI 还很年轻，未来也有许多未知。
 
 Ember AI — Let Ideas Become Reality.
 
-【或与第一分训用拉的宿诺
+【给予用户的承诺】
 
 Ember AI 是一个从零开始的开源项目。
 
