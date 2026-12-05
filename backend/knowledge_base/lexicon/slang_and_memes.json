@@ -2,99 +2,1543 @@
   "schema_version": "1.0.0",
   "file_id": "slang_and_memes",
   "data_version": "0.1.0",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-05T00:00:00Z",
   "entries": [
     {
       "id": "slang_001",
       "term": "破防",
-      "variants": ["破大防", "我破防了"],
-      "literal_meaning": "心理防线被突破",
+      "variants": [
+        "破大防",
+        "直接破防",
+        "有点破防"
+      ],
+      "literal_meaning": "防线被突破，引申为心理防线被触动或情绪失控",
       "contextual_senses": [
         {
-          "meaning": "受到情绪冲击，感到难过、委屈或失落",
-          "pragmatic_tag": "negative_emotion",
-          "trigger_cues": ["难过", "委屈", "失望"],
-          "sentiment_score": -0.7
+          "type": "seeking_comfort",
+          "triggers": [
+            "难过",
+            "委屈",
+            "想哭",
+            "心疼"
+          ],
+          "sentiment_score": -0.65
         },
         {
-          "meaning": "被某件事情逗笑或惊讶，也可能用于夸张表达",
-          "pragmatic_tag": "humorous_reaction",
-          "trigger_cues": ["哈哈", "笑死", "没想到"],
-          "sentiment_score": 0.3
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "笑死",
+            "太真实了"
+          ],
+          "sentiment_score": 0.25
         }
       ]
     },
     {
       "id": "slang_002",
       "term": "绷不住了",
-      "variants": ["绷不住", "真的绷不住了"],
-      "literal_meaning": "无法继续维持原有状态",
+      "variants": [
+        "我绷不住了",
+        "真的绷不住",
+        "绷不住"
+      ],
+      "literal_meaning": "无法继续维持情绪或表情，常用于表达忍不住笑或情绪失控",
       "contextual_senses": [
         {
-          "meaning": "情绪达到临界点，无法继续忍耐",
-          "pragmatic_tag": "emotional_overflow",
-          "trigger_cues": ["忍不住", "受不了了"],
-          "sentiment_score": -0.3
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "笑死",
+            "太搞笑",
+            "离谱"
+          ],
+          "sentiment_score": 0.5
         },
         {
-          "meaning": "觉得事情非常好笑或离谱",
-          "pragmatic_tag": "humorous_reaction",
-          "trigger_cues": ["搞笑", "离谱", "笑死"],
-          "sentiment_score": 0.6
+          "type": "seeking_comfort",
+          "triggers": [
+            "难受",
+            "压力",
+            "撑不住",
+            "想哭"
+          ],
+          "sentiment_score": -0.55
         }
       ]
     },
     {
       "id": "slang_003",
       "term": "逆天",
-      "variants": ["太逆天了", "逆天操作"],
-      "literal_meaning": "违背常理或超出常规",
+      "variants": [
+        "太逆天了",
+        "逆天操作",
+        "逆天啊"
+      ],
+      "literal_meaning": "形容事情超出常理或令人震惊，可褒可贬",
       "contextual_senses": [
         {
-          "meaning": "形容某件事令人震惊、离谱或难以理解",
-          "pragmatic_tag": "surprise",
-          "trigger_cues": ["离谱", "震惊", "不可思议"],
-          "sentiment_score": -0.2
+          "type": "praise",
+          "triggers": [
+            "厉害",
+            "强",
+            "天才",
+            "牛"
+          ],
+          "sentiment_score": 0.65
         },
         {
-          "meaning": "形容某人或某事表现异常出色",
-          "pragmatic_tag": "praise",
-          "trigger_cues": ["厉害", "强大", "操作"],
-          "sentiment_score": 0.8
+          "type": "sarcasm",
+          "triggers": [
+            "离谱",
+            "无语",
+            "搞砸",
+            "什么鬼"
+          ],
+          "sentiment_score": -0.6
         }
       ]
     },
     {
       "id": "slang_004",
       "term": "笑死",
-      "variants": ["笑死我了", "真的笑死"],
-      "literal_meaning": "因发笑而夸张表达",
+      "variants": [
+        "笑死我了",
+        "真的笑死",
+        "笑不活了"
+      ],
+      "literal_meaning": "夸张表达觉得某事非常好笑",
       "contextual_senses": [
         {
-          "meaning": "表示觉得某件事非常好笑",
-          "pragmatic_tag": "humor",
-          "trigger_cues": ["哈哈", "搞笑", "有意思"],
-          "sentiment_score": 0.8
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "搞笑",
+            "有意思",
+            "乐死"
+          ],
+          "sentiment_score": 0.65
         },
         {
-          "meaning": "用于缓和语气，不一定真的在笑",
-          "pragmatic_tag": "tone_softening",
-          "trigger_cues": ["聊天", "调侃", "吐槽"],
-          "sentiment_score": 0.3
+          "type": "sarcasm",
+          "triggers": [
+            "无语",
+            "离谱",
+            "呵呵",
+            "🙃"
+          ],
+          "sentiment_score": -0.3
         }
       ]
     },
     {
       "id": "slang_005",
       "term": "尊嘟假嘟",
-      "variants": ["尊嘟", "假嘟"],
-      "literal_meaning": "真的还是假的",
+      "variants": [
+        "尊嘟",
+        "假嘟",
+        "尊嘟假嘟啊"
+      ],
+      "literal_meaning": "“真的假的”的可爱化谐音表达",
       "contextual_senses": [
         {
-          "meaning": "用可爱、调皮的语气表达惊讶或怀疑",
-          "pragmatic_tag": "playful_question",
-          "trigger_cues": ["真的吗", "真的假的", "不会吧"],
+          "type": "banter",
+          "triggers": [
+            "真的吗",
+            "真的假的",
+            "哈哈",
+            "不会吧"
+          ],
+          "sentiment_score": 0.45
+        },
+        {
+          "type": "seeking_comfort",
+          "triggers": [
+            "不敢相信",
+            "震惊",
+            "真的吗"
+          ],
+          "sentiment_score": 0.1
+        }
+      ]
+    },
+    {
+      "id": "slang_006",
+      "term": "栓Q",
+      "variants": [
+        "栓q了",
+        "我真的栓Q"
+      ],
+      "literal_meaning": "Thank you 的谐音变体，常用于表达无奈、感谢或调侃",
+      "contextual_senses": [
+        {
+          "type": "sarcasm",
+          "triggers": [
+            "无语",
+            "服了",
+            "离谱",
+            "谢谢你"
+          ],
+          "sentiment_score": -0.45
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "整活",
+            "玩笑"
+          ],
+          "sentiment_score": 0.25
+        }
+      ]
+    },
+    {
+      "id": "slang_007",
+      "term": "我真的会谢",
+      "variants": [
+        "真的会谢",
+        "我会谢"
+      ],
+      "literal_meaning": "表达无奈、哭笑不得或对某事感到无语",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "无语",
+            "又来了",
+            "烦死了",
+            "怎么这样"
+          ],
+          "sentiment_score": -0.55
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "小事",
+            "开玩笑"
+          ],
+          "sentiment_score": 0.15
+        }
+      ]
+    },
+    {
+      "id": "slang_008",
+      "term": "有一说一",
+      "variants": [
+        "有一说一啊",
+        "讲真"
+      ],
+      "literal_meaning": "表示接下来要说真实看法或客观评价",
+      "contextual_senses": [
+        {
+          "type": "neutral_remark",
+          "triggers": [
+            "确实",
+            "事实",
+            "客观",
+            "认真说"
+          ],
+          "sentiment_score": 0.1
+        },
+        {
+          "type": "praise",
+          "triggers": [
+            "不错",
+            "厉害",
+            "好看",
+            "靠谱"
+          ],
+          "sentiment_score": 0.55
+        }
+      ]
+    },
+    {
+      "id": "slang_009",
+      "term": "真有你的",
+      "variants": [
+        "真有你的啊",
+        "还得是你"
+      ],
+      "literal_meaning": "对某人的表现作出评价，可表示赞赏，也可表示讽刺",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "厉害",
+            "聪明",
+            "漂亮",
+            "可以"
+          ],
+          "sentiment_score": 0.65
+        },
+        {
+          "type": "sarcasm",
+          "triggers": [
+            "离谱",
+            "无语",
+            "搞砸",
+            "服了"
+          ],
+          "sentiment_score": -0.5
+        }
+      ]
+    },
+    {
+      "id": "slang_010",
+      "term": "泰裤辣",
+      "variants": [
+        "太酷啦",
+        "泰酷辣"
+      ],
+      "literal_meaning": "“太酷了”的谐音表达，用于夸赞某事很酷",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "帅",
+            "厉害",
+            "酷",
+            "牛"
+          ],
+          "sentiment_score": 0.75
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "玩梗",
+            "整活"
+          ],
+          "sentiment_score": 0.3
+        }
+      ]
+    },
+    {
+      "id": "slang_011",
+      "term": "寄了",
+      "variants": [
+        "寄了寄了",
+        "这把寄了",
+        "彻底寄了"
+      ],
+      "literal_meaning": "“没了”的谐音变体，表示事情失败或失去希望",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "失败",
+            "完蛋",
+            "没救了",
+            "搞砸"
+          ],
+          "sentiment_score": -0.65
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "游戏",
+            "这把",
+            "下次"
+          ],
+          "sentiment_score": -0.1
+        }
+      ]
+    },
+    {
+      "id": "slang_012",
+      "term": "拿捏",
+      "variants": [
+        "被拿捏了",
+        "稳稳拿捏",
+        "拿捏住"
+      ],
+      "literal_meaning": "原指用手捏住，引申为掌控局面或精准把握某事",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "掌控",
+            "厉害",
+            "精准",
+            "稳"
+          ],
+          "sentiment_score": 0.7
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "轻松",
+            "小意思"
+          ],
+          "sentiment_score": 0.35
+        }
+      ]
+    },
+    {
+      "id": "slang_013",
+      "term": "硬控",
+      "variants": [
+        "硬控我",
+        "被硬控",
+        "硬控几分钟"
+      ],
+      "literal_meaning": "游戏术语中强制控制目标无法行动，引申为吸引注意力或占用时间",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "上头",
+            "停不下来",
+            "太好看了",
+            "迷住了"
+          ],
+          "sentiment_score": 0.65
+        },
+        {
+          "type": "helplessness",
+          "triggers": [
+            "耽误",
+            "卡住",
+            "出不去了",
+            "😅"
+          ],
+          "sentiment_score": -0.35
+        }
+      ]
+    },
+    {
+      "id": "slang_014",
+      "term": "city不city",
+      "variants": [
+        "city不city啊",
+        "很city",
+        "不city"
+      ],
+      "literal_meaning": "中英混搭问句，字面意为“时髦不时髦/洋气不洋气”",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "啊",
+            "哈哈",
+            "潮流",
+            "新鲜"
+          ],
+          "sentiment_score": 0.35
+        },
+        {
+          "type": "praise",
+          "triggers": [
+            "好看",
+            "高级",
+            "赞"
+          ],
+          "sentiment_score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "slang_015",
+      "term": "松弛感",
+      "variants": [
+        "有松弛感",
+        "缺乏松弛感"
+      ],
+      "literal_meaning": "形容一种放松、自在、不紧绷的状态",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "舒服",
+            "自在",
+            "从容",
+            "喜欢"
+          ],
+          "sentiment_score": 0.7
+        },
+        {
+          "type": "venting",
+          "triggers": [
+            "太累",
+            "焦虑",
+            "紧绷",
+            "喘不过气"
+          ],
+          "sentiment_score": -0.5
+        }
+      ]
+    },
+    {
+      "id": "slang_016",
+      "term": "emo",
+      "variants": [
+        "emo了",
+        "好emo",
+        "有点emo",
+        "深夜emo"
+      ],
+      "literal_meaning": "源自情绪化音乐风格英文缩写，中文常见于表达低落或玩梗自嘲",
+      "contextual_senses": [
+        {
+          "type": "seeking_comfort",
+          "triggers": [
+            "难过",
+            "孤单",
+            "叹气",
+            "晚安"
+          ],
+          "sentiment_score": -0.65
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "突然",
+            "矫情",
+            "😅"
+          ],
+          "sentiment_score": -0.2
+        }
+      ]
+    },
+    {
+      "id": "slang_017",
+      "term": "退退退",
+      "variants": [
+        "退！退！退！",
+        "给我退",
+        "退散"
+      ],
+      "literal_meaning": "向后退的叠词呼喊",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "别立flag",
+            "哈哈",
+            "远离",
+            "厄运"
+          ],
+          "sentiment_score": 0.25
+        },
+        {
+          "type": "venting",
+          "triggers": [
+            "烦",
+            "别来",
+            "走开"
+          ],
+          "sentiment_score": -0.55
+        }
+      ]
+    },
+    {
+      "id": "slang_018",
+      "term": "芭比Q了",
+      "variants": [
+        "芭比q了",
+        "彻底芭比Q",
+        "完了芭比Q"
+      ],
+      "literal_meaning": "Barbecue（烧烤）的谐音，引申为烤焦、完蛋",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "完蛋",
+            "糟了",
+            "搞砸",
+            "崩溃"
+          ],
+          "sentiment_score": -0.7
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "😅",
+            "小场面"
+          ],
+          "sentiment_score": -0.2
+        }
+      ]
+    },
+    {
+      "id": "slang_019",
+      "term": "绝绝子",
+      "variants": [
+        "绝绝子啊"
+      ],
+      "literal_meaning": "“绝”加上叠词后缀，表示极度突出",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "好看",
+            "好用",
+            "喜欢",
+            "太棒"
+          ],
+          "sentiment_score": 0.75
+        },
+        {
+          "type": "sarcasm",
+          "triggers": [
+            "无语",
+            "离谱",
+            "🙃",
+            "真是"
+          ],
+          "sentiment_score": -0.6
+        }
+      ]
+    },
+    {
+      "id": "slang_020",
+      "term": "拿来吧你",
+      "variants": [
+        "拿来吧",
+        "直接拿来",
+        "拿来吧你！"
+      ],
+      "literal_meaning": "命令式口语，意为把东西交给我",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "偷走",
+            "借我",
+            "香"
+          ],
           "sentiment_score": 0.5
+        },
+        {
+          "type": "praise",
+          "triggers": [
+            "刚好需要",
+            "太实用",
+            "收下了"
+          ],
+          "sentiment_score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "slang_021",
+      "term": "水灵灵地",
+      "variants": [
+        "水灵灵",
+        "水灵灵的"
+      ],
+      "literal_meaning": "形容鲜嫩、水润、有灵气的样子",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "出现",
+            "卡住",
+            "翻车"
+          ],
+          "sentiment_score": 0.25
+        },
+        {
+          "type": "praise",
+          "triggers": [
+            "可爱",
+            "清爽",
+            "好看"
+          ],
+          "sentiment_score": 0.65
+        }
+      ]
+    },
+    {
+      "id": "slang_022",
+      "term": "无语子",
+      "variants": [
+        "大无语",
+        "无语死了"
+      ],
+      "literal_meaning": "“无语”加上口语后缀，表示说不出话",
+      "contextual_senses": [
+        {
+          "type": "helplessness",
+          "triggers": [
+            "服了",
+            "怎么这样",
+            "好吧",
+            "😒"
+          ],
+          "sentiment_score": -0.55
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "笑死",
+            "真是服了你"
+          ],
+          "sentiment_score": -0.1
+        }
+      ]
+    },
+    {
+      "id": "slang_023",
+      "term": "躺平",
+      "variants": [
+        "躺平了",
+        "彻底躺平",
+        "先躺平"
+      ],
+      "literal_meaning": "平躺休息",
+      "contextual_senses": [
+        {
+          "type": "helplessness",
+          "triggers": [
+            "卷不动",
+            "累了",
+            "算了",
+            "摆烂"
+          ],
+          "sentiment_score": -0.35
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "下班",
+            "周末",
+            "哈哈",
+            "葛优躺"
+          ],
+          "sentiment_score": 0.4
+        }
+      ]
+    },
+    {
+      "id": "slang_024",
+      "term": "摆烂",
+      "variants": [
+        "摆烂了",
+        "开始摆烂",
+        "摆大烂"
+      ],
+      "literal_meaning": "把事情搁置不管、任其发展",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "不想动",
+            "烦",
+            "放弃",
+            "太难了"
+          ],
+          "sentiment_score": -0.6
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "今晚",
+            "先这样"
+          ],
+          "sentiment_score": 0.15
+        }
+      ]
+    },
+    {
+      "id": "slang_025",
+      "term": "内卷",
+      "variants": [
+        "太卷了",
+        "卷起来",
+        "恶性内卷"
+      ],
+      "literal_meaning": "内部过度竞争、投入增加但边际收益递减",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "加班",
+            "累死",
+            "没必要",
+            "压力"
+          ],
+          "sentiment_score": -0.6
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "这么拼",
+            "卷王"
+          ],
+          "sentiment_score": 0.2
+        }
+      ]
+    },
+    {
+      "id": "slang_026",
+      "term": "yyds",
+      "variants": [
+        "YYDS",
+        "永远的神"
+      ],
+      "literal_meaning": "“永远的神”拼音首字母缩写",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "好用",
+            "靠谱",
+            "爱了",
+            "最强"
+          ],
+          "sentiment_score": 0.8
+        },
+        {
+          "type": "sarcasm",
+          "triggers": [
+            "😅",
+            "崩溃",
+            "就这"
+          ],
+          "sentiment_score": -0.55
+        }
+      ]
+    },
+    {
+      "id": "slang_027",
+      "term": "awsl",
+      "variants": [
+        "AWSL",
+        "啊我死了"
+      ],
+      "literal_meaning": "“啊我死了”拼音首字母缩写；即使该词通常用于夸张表达喜欢或玩梗，也不能仅凭词语本身排除真实危险信号，必须结合上下文判断",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "可爱",
+            "萌",
+            "治愈",
+            "猫"
+          ],
+          "sentiment_score": 0.75
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "太甜",
+            "受不了"
+          ],
+          "sentiment_score": 0.5
+        }
+      ]
+    },
+    {
+      "id": "slang_028",
+      "term": "nsdd",
+      "variants": [
+        "NSDD",
+        "你说得对",
+        "你说的对"
+      ],
+      "literal_meaning": "“你说得对”拼音首字母缩写",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "确实",
+            "有理",
+            "赞同"
+          ],
+          "sentiment_score": 0.5
+        },
+        {
+          "type": "sarcasm",
+          "triggers": [
+            "呵呵",
+            "行吧",
+            "🙃",
+            "随你"
+          ],
+          "sentiment_score": -0.5
+        }
+      ]
+    },
+    {
+      "id": "slang_029",
+      "term": "集美",
+      "variants": [
+        "集美们"
+      ],
+      "literal_meaning": "“姐妹”的谐音变体",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "快看",
+            "哈哈",
+            "救命",
+            "谁懂"
+          ],
+          "sentiment_score": 0.45
+        },
+        {
+          "type": "seeking_comfort",
+          "triggers": [
+            "吐槽",
+            "委屈",
+            "怎么办"
+          ],
+          "sentiment_score": -0.2
+        }
+      ]
+    },
+    {
+      "id": "slang_030",
+      "term": "谁懂啊",
+      "variants": [
+        "谁懂",
+        "谁懂啊家人们",
+        "懂的都懂"
+      ],
+      "literal_meaning": "谁能理解这种感受",
+      "contextual_senses": [
+        {
+          "type": "seeking_comfort",
+          "triggers": [
+            "委屈",
+            "累",
+            "只有我",
+            "理解"
+          ],
+          "sentiment_score": -0.35
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "太真实",
+            "同款"
+          ],
+          "sentiment_score": 0.4
+        }
+      ]
+    },
+    {
+      "id": "slang_031",
+      "term": "信你个鬼",
+      "variants": [
+        "信你个鬼糟老头子坏得很",
+        "骗鬼呢"
+      ],
+      "literal_meaning": "我才不信你说的鬼话",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "吹牛",
+            "别瞎说"
+          ],
+          "sentiment_score": 0.3
+        },
+        {
+          "type": "sarcasm",
+          "triggers": [
+            "呵呵",
+            "敷衍",
+            "不信"
+          ],
+          "sentiment_score": -0.55
+        }
+      ]
+    },
+    {
+      "id": "slang_032",
+      "term": "就这",
+      "variants": [
+        "就这？",
+        "就这啊"
+      ],
+      "literal_meaning": "仅仅是这样而已",
+      "contextual_senses": [
+        {
+          "type": "sarcasm",
+          "triggers": [
+            "？",
+            "没劲",
+            "失望",
+            "🙃"
+          ],
+          "sentiment_score": -0.6
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "完了",
+            "这么快"
+          ],
+          "sentiment_score": 0.25
+        }
+      ]
+    },
+    {
+      "id": "slang_033",
+      "term": "好家伙",
+      "variants": [
+        "好家伙！",
+        "好一个"
+      ],
+      "literal_meaning": "带有惊叹意味的感叹词",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "！",
+            "哈哈",
+            "居然",
+            "反转"
+          ],
+          "sentiment_score": 0.3
+        },
+        {
+          "type": "venting",
+          "triggers": [
+            "又来",
+            "离谱",
+            "崩溃"
+          ],
+          "sentiment_score": -0.55
+        }
+      ]
+    },
+    {
+      "id": "slang_034",
+      "term": "什么鬼",
+      "variants": [
+        "啥玩意",
+        "什么玩意儿"
+      ],
+      "literal_meaning": "这到底是什么东西",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "？",
+            "报错",
+            "看不懂",
+            "烦"
+          ],
+          "sentiment_score": -0.55
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "奇葩",
+            "笑死"
+          ],
+          "sentiment_score": 0.15
+        }
+      ]
+    },
+    {
+      "id": "slang_035",
+      "term": "救命",
+      "variants": [
+        "救命啊",
+        "救大命"
+      ],
+      "literal_meaning": "呼救求助，日常聊天中常作夸张口头禅",
+      "contextual_senses": [
+        {
+          "type": "seeking_comfort",
+          "triggers": [
+            "怎么办",
+            "卡住",
+            "急",
+            "不会"
+          ],
+          "sentiment_score": -0.6
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "太社死",
+            "笑死",
+            "可爱"
+          ],
+          "sentiment_score": 0.35
+        }
+      ]
+    },
+    {
+      "id": "slang_036",
+      "term": "社死",
+      "variants": [
+        "社会性死亡",
+        "太社死了",
+        "当场社死"
+      ],
+      "literal_meaning": "在社交场合极度尴尬，非字面死亡",
+      "contextual_senses": [
+        {
+          "type": "helplessness",
+          "triggers": [
+            "尴尬",
+            "丢人",
+            "脚趾抠地",
+            "😅"
+          ],
+          "sentiment_score": -0.55
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "笑死",
+            "回忆起来"
+          ],
+          "sentiment_score": 0.1
+        }
+      ]
+    },
+    {
+      "id": "slang_037",
+      "term": "脚趾抠地",
+      "variants": [
+        "抠出三室一厅",
+        "脚趾抓地"
+      ],
+      "literal_meaning": "因紧张或尴尬而脚趾用力抓紧地面",
+      "contextual_senses": [
+        {
+          "type": "helplessness",
+          "triggers": [
+            "尴尬",
+            "社死",
+            "受不了",
+            "😅"
+          ],
+          "sentiment_score": -0.5
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "笑死",
+            "太尬了"
+          ],
+          "sentiment_score": 0.15
+        }
+      ]
+    },
+    {
+      "id": "slang_038",
+      "term": "拿下",
+      "variants": [
+        "轻松拿下",
+        "稳稳拿下",
+        "拿下了"
+      ],
+      "literal_meaning": "攻克或把目标搞定",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "搞定",
+            "成功",
+            "顺利",
+            "漂亮"
+          ],
+          "sentiment_score": 0.75
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "看我",
+            "没问题",
+            "哈哈"
+          ],
+          "sentiment_score": 0.45
+        }
+      ]
+    },
+    {
+      "id": "slang_039",
+      "term": "整活",
+      "variants": [
+        "整点活",
+        "搞整活",
+        "整新活"
+      ],
+      "literal_meaning": "创作或制造有创意、有看点的花样",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "创意",
+            "脑洞",
+            "乐子"
+          ],
+          "sentiment_score": 0.55
+        },
+        {
+          "type": "venting",
+          "triggers": [
+            "瞎折腾",
+            "离谱",
+            "别搞"
+          ],
+          "sentiment_score": -0.45
+        }
+      ]
+    },
+    {
+      "id": "slang_040",
+      "term": "大冤种",
+      "variants": [
+        "冤种",
+        "纯纯冤种"
+      ],
+      "literal_meaning": "吃了亏却还傻乎乎付出的人",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "踩坑",
+            "亏了",
+            "白忙活",
+            "气死"
+          ],
+          "sentiment_score": -0.65
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "笑死",
+            "下次注意"
+          ],
+          "sentiment_score": -0.15
+        }
+      ]
+    },
+    {
+      "id": "slang_041",
+      "term": "摸鱼",
+      "variants": [
+        "摸鱼中",
+        "带薪摸鱼"
+      ],
+      "literal_meaning": "在水中摸鱼，比喻工作或学习时偷懒放松",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "上班",
+            "偷懒",
+            "放松"
+          ],
+          "sentiment_score": 0.4
+        },
+        {
+          "type": "helplessness",
+          "triggers": [
+            "效率低",
+            "走神",
+            "犯困"
+          ],
+          "sentiment_score": -0.2
+        }
+      ]
+    },
+    {
+      "id": "slang_042",
+      "term": "防沉迷",
+      "variants": [
+        "开启防沉迷",
+        "防沉迷了"
+      ],
+      "literal_meaning": "防止过度沉浸于游戏或屏幕",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "熬夜",
+            "太晚了",
+            "哈哈",
+            "睡觉"
+          ],
+          "sentiment_score": 0.3
+        },
+        {
+          "type": "helplessness",
+          "triggers": [
+            "没时间",
+            "限制",
+            "好吧"
+          ],
+          "sentiment_score": -0.3
+        }
+      ]
+    },
+    {
+      "id": "slang_043",
+      "term": "硬核",
+      "variants": [
+        "太硬核了",
+        "硬核操作",
+        "真硬核"
+      ],
+      "literal_meaning": "源自 Hardcore，指专业、扎实、高门槛或不含糊",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "专业",
+            "干货",
+            "厉害",
+            "靠谱"
+          ],
+          "sentiment_score": 0.75
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "直接",
+            "原始"
+          ],
+          "sentiment_score": 0.35
+        }
+      ]
+    },
+    {
+      "id": "slang_044",
+      "term": "脑洞大开",
+      "variants": [
+        "神脑洞",
+        "开脑洞"
+      ],
+      "literal_meaning": "想象力发散、创意奇特",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "创意",
+            "有趣",
+            "点子",
+            "厉害"
+          ],
+          "sentiment_score": 0.7
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "假如",
+            "假设"
+          ],
+          "sentiment_score": 0.45
+        }
+      ]
+    },
+    {
+      "id": "slang_045",
+      "term": "赛博",
+      "variants": [
+        "赛博朋克",
+        "赛博精神病",
+        "赛博算命",
+        "赛博宠物"
+      ],
+      "literal_meaning": "Cyber 的音译，指代数字或网络虚拟空间",
+      "contextual_senses": [
+        {
+          "type": "banter",
+          "triggers": [
+            "AI",
+            "电子",
+            "哈哈",
+            "虚拟"
+          ],
+          "sentiment_score": 0.4
+        },
+        {
+          "type": "venting",
+          "triggers": [
+            "屏幕",
+            "熬夜",
+            "累",
+            "眼酸"
+          ],
+          "sentiment_score": -0.35
+        }
+      ]
+    },
+    {
+      "id": "slang_046",
+      "term": "分寸感",
+      "variants": [
+        "有分寸",
+        "掌握分寸"
+      ],
+      "literal_meaning": "把握好尺度与界限",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "舒服",
+            "自然",
+            "贴心",
+            "懂事"
+          ],
+          "sentiment_score": 0.75
+        },
+        {
+          "type": "neutral_remark",
+          "triggers": [
+            "注意",
+            "把握",
+            "适度"
+          ],
+          "sentiment_score": 0.05
+        }
+      ]
+    },
+    {
+      "id": "slang_047",
+      "term": "翻车",
+      "variants": [
+        "翻车了",
+        "大型翻车",
+        "翻车现场"
+      ],
+      "literal_meaning": "车辆倾覆，比喻计划、操作或表现失控失败",
+      "contextual_senses": [
+        {
+          "type": "venting",
+          "triggers": [
+            "失败",
+            "出错",
+            "搞砸",
+            "糟了"
+          ],
+          "sentiment_score": -0.65
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "小插曲",
+            "下次稳住"
+          ],
+          "sentiment_score": -0.15
+        }
+      ]
+    },
+    {
+      "id": "slang_048",
+      "term": "真香",
+      "variants": [
+        "真香警告",
+        "太香了"
+      ],
+      "literal_meaning": "原本说不要或嫌弃，后来觉得真不错",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "好用",
+            "喜欢",
+            "超出预期",
+            "赞"
+          ],
+          "sentiment_score": 0.75
+        },
+        {
+          "type": "banter",
+          "triggers": [
+            "哈哈",
+            "刚才还说",
+            "打脸"
+          ],
+          "sentiment_score": 0.4
+        }
+      ]
+    },
+    {
+      "id": "slang_049",
+      "term": "上头",
+      "variants": [
+        "太上头了",
+        "上头了",
+        "有点上头"
+      ],
+      "literal_meaning": "酒精或情绪冲上头脑，引申为着迷或情绪激荡",
+      "contextual_senses": [
+        {
+          "type": "praise",
+          "triggers": [
+            "停不下来",
+            "带劲",
+            "喜欢",
+            "有趣"
+          ],
+          "sentiment_score": 0.65
+        },
+        {
+          "type": "helplessness",
+          "triggers": [
+            "别较真",
+            "冷静",
+            "有点烦"
+          ],
+          "sentiment_score": -0.35
+        }
+      ]
+    },
+    {
+      "id": "slang_050",
+      "term": "放平心态",
+      "variants": [
+        "调整心态",
+        "摆正心态",
+        "稳住心态"
+      ],
+      "literal_meaning": "端正心理状态，保持平和",
+      "contextual_senses": [
+        {
+          "type": "seeking_comfort",
+          "triggers": [
+            "别急",
+            "慢慢来",
+            "深呼吸",
+            "没关系"
+          ],
+          "sentiment_score": 0.25
+        },
+        {
+          "type": "neutral_remark",
+          "triggers": [
+            "冷静",
+            "理性",
+            "看待"
+          ],
+          "sentiment_score": 0.1
         }
       ]
     }
