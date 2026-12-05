@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node / frontend
+node_modules/
+
+# runtime data
+data/*
+!data/.gitkeep
+backend/knowledge_base/tmp/

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "file_id": "slang_and_memes",
+  "data_version": "0.1.0",
+  "updated_at": "2026-12-05",
+  "entries": [
+    {
+      "id": "slang_001",
+      "term": "破防",
+      "variants": ["破大防", "我破防了"],
+      "literal_meaning": "心理防线被突破",
+      "contextual_senses": [
+        {
+          "meaning": "受到情绪冲击，感到难过、委屈或失落",
+          "pragmatic_tag": "negative_emotion",
+          "trigger_cues": ["难过", "委屈", "失望"],
+          "sentiment_score": -0.7
+        },
+        {
+          "meaning": "被某件事情逗笑或惊讶，也可能用于夸张表达",
+          "pragmatic_tag": "humorous_reaction",
+          "trigger_cues": ["哈哈", "笑死", "没想到"],
+          "sentiment_score": 0.3
+        }
+      ]
+    },
+    {
+      "id": "slang_002",
+      "term": "绷不住了",
+      "variants": ["绷不住", "真的绷不住了"],
+      "literal_meaning": "无法继续维持原有状态",
+      "contextual_senses": [
+        {
+          "meaning": "情绪达到临界点，无法继续忍耐",
+          "pragmatic_tag": "emotional_overflow",
+          "trigger_cues": ["忍不住", "受不了了"],
+          "sentiment_score": -0.3
+        },
+        {
+          "meaning": "觉得事情非常好笑或离谱",
+          "pragmatic_tag": "humorous_reaction",
+          "trigger_cues": ["搞笑", "离谱", "笑死"],
+          "sentiment_score": 0.6
+        }
+      ]
+    },
+    {
+      "id": "slang_003",
+      "term": "逆天",
+      "variants": ["太逆天了", "逆天操作"],
+      "literal_meaning": "违背常理或超出常规",
+      "contextual_senses": [
+        {
+          "meaning": "形容某件事令人震惊、离谱或难以理解",
+          "pragmatic_tag": "surprise",
+          "trigger_cues": ["离谱", "震惊", "不可思议"],
+          "sentiment_score": -0.2
+        },
+        {
+          "meaning": "形容某人或某事表现异常出色",
+          "pragmatic_tag": "praise",
+          "trigger_cues": ["厉害", "强大", "操作"],
+          "sentiment_score": 0.8
+        }
+      ]
+    },
+    {
+      "id": "slang_004",
+      "term": "笑死",
+      "variants": ["笑死我了", "真的笑死"],
+      "literal_meaning": "因发笑而夸张表达",
+      "contextual_senses": [
+        {
+          "meaning": "表示觉得某件事非常好笑",
+          "pragmatic_tag": "humor",
+          "trigger_cues": ["哈哈", "搞笑", "有意思"],
+          "sentiment_score": 0.8
+        },
+        {
+          "meaning": "用于缓和语气，不一定真的在笑",
+          "pragmatic_tag": "tone_softening",
+          "trigger_cues": ["聊天", "调侃", "吐槽"],
+          "sentiment_score": 0.3
+        }
+      ]
+    },
+    {
+      "id": "slang_005",
+      "term": "尊嘟假嘟",
+      "variants": ["尊嘟", "假嘟"],
+      "literal_meaning": "真的还是假的",
+      "contextual_senses": [
+        {
+          "meaning": "用可爱、调皮的语气表达惊讶或怀疑",
+          "pragmatic_tag": "playful_question",
+          "trigger_cues": ["真的吗", "真的假的", "不会吧"],
+          "sentiment_score": 0.5
+        }
+      ]
+    }
+  ]
+}
